@@ -1,0 +1,2 @@
+database name- student_database
+table name- userstbl
